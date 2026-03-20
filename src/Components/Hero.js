@@ -70,7 +70,7 @@ const Hero = () => {
         </div>
 
         <div className="relative">
-          <div className="relative z-10 bg-white p-2 rounded-3xl shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500 border border-gray-100">
+          <div className="relative z-10 bg-white p-2 rounded-3xl shadow-2xl 0 border border-gray-100">
             <img
               src="/tela_principal.png"
               alt="Dashboard Preview"

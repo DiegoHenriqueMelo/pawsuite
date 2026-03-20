@@ -10,7 +10,7 @@ const Customization = () => {
                             <img src="/tela_pets.png" alt="Prontuário App Mobile" className="rounded-3xl shadow-2xl mx-auto transform hover:scale-105 transition-transform duration-500" />
                             
                             {/* Floating Stats */}
-                            <div className="absolute top-20 -right-10 bg-white p-6 rounded-2xl shadow-xl border border-gray-50 animate-bounce-slow hidden md:block">
+                            <div className="absolute top-20 -right-10 bg-white p-6 rounded-2xl shadow-xl border border-gray-50  md:block">
                                 <p className="text-gray-400 text-xs font-bold uppercase tracking-wider mb-1">Vacinas em dia</p>
                                 <div className="flex items-center gap-2">
                                     <span className="text-3xl font-extrabold text-tealVitality">98%</span>
