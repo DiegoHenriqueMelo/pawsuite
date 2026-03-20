@@ -116,7 +116,7 @@ const Pricing = () => {
               </li>
             </ul>
             <button className="w-full py-4 rounded-xl font-bold border-2 border-midnight text-midnight hover:bg-midnight hover:text-white transition-all">
-              Começar Grátis
+              Solicite Visita Tecnica
             </button>
           </div>
 
@@ -134,8 +134,8 @@ const Pricing = () => {
               Tudo para crescer seu pet shop.
             </p>
             <div className="mb-6">
-              <span className="text-5xl font-extrabold text-white">R$ 199</span>
-              <span className="text-gray-400">/mês</span>
+              <span className="text-5xl font-extrabold text-white"></span>
+              <span className="text-gray-400"></span>
             </div>
             <ul className="space-y-4 mb-8 flex-1">
               <li className="flex items-start gap-3 text-gray-300">
@@ -254,7 +254,7 @@ const Pricing = () => {
               </li>
             </ul>
             <button className="w-full py-4 rounded-xl font-bold bg-pawOrange text-white hover:bg-orange-600 transition-all shadow-lg shadow-pawOrange/25 hover:shadow-pawOrange/40 transform hover:-translate-y-1">
-              Assinar Agora
+              Em Breve
             </button>
           </div>
 

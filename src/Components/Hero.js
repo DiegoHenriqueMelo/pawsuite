@@ -28,7 +28,8 @@ const Hero = () => {
             patas.
           </p>
           <div className="flex flex-col sm:flex-row gap-4" data-aos="fade-up" data-aos-delay="400">
-            <button className="bg-tealVitality text-white px-8 py-4 rounded-xl font-bold text-lg transition-all shadow-xl shadow-tealVitality/30 transform hover:-translate-y-1 flex items-center justify-center gap-2">
+            <a href="https://wa.me/5516997502577?text=Olá, gostia de saber mais sobre o PawSuite.">
+                        <button className="bg-tealVitality text-white px-8 py-4 rounded-xl font-bold text-lg transition-all shadow-xl shadow-tealVitality/30 transform hover:-translate-y-1 flex items-center justify-center gap-2">
               Começar Agora
               <svg
                 className="w-5 h-5"
@@ -43,7 +44,8 @@ const Hero = () => {
                   d="M17 8l4 4m0 0l-4 4m4-4H3"
                 ></path>
               </svg>
-            </button>
+            </button></a>
+
             <button className="px-8 py-4 rounded-xl font-bold text-lg text-gray-600 hover:bg-softIvory transition-all border border-gray-200 flex items-center justify-center gap-2">
               <svg
                 className="w-5 h-5"
