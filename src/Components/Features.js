@@ -1,80 +1,180 @@
-import React from 'react';
+import React from "react";
+import Reveal from "./ui/Reveal";
+import SectionLabel from "./ui/SectionLabel";
+import SpotlightCard from "./ui/SpotlightCard";
 
-const Features = () => {
-    return (
-        <section className="py-24 bg-softIvory relative overflow-hidden" id="features">
-            <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent"></div>
-            
-            <div className="max-w-7xl mx-auto px-6">
-                <div className="text-center mb-20 max-w-3xl mx-auto" data-aos="fade-up">
-                    <span className="text-pawOrange font-bold tracking-widest uppercase text-sm mb-4 block">Funcionalidades</span>
-                    <h2 className="text-4xl font-extrabold text-midnight mb-6">Administre com confiança</h2>
-                    <p className="text-gray-500 text-lg leading-relaxed">
-                        Ferramentas poderosas desenhadas especificamente para o fluxo de trabalho de clínicas veterinárias e pet shops.
-                    </p>
-                </div>
-                
-                <div className="grid md:grid-cols-3 gap-8">
-                    {/* Feature Card 1 */}
-                    <div className="group bg-white p-10 rounded-[40px] shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 relative overflow-hidden" data-aos="fade-up" data-aos-delay="0">
-                        <div className="absolute top-0 right-0 w-32 h-32 bg-tealVitality/5 rounded-bl-[100px] -mr-10 -mt-10 transition-transform group-hover:scale-150 duration-500"></div>
-                        
-                        <div className="w-16 h-16 bg-tealVitality/10 rounded-2xl flex items-center justify-center text-tealVitality mb-8 group-hover:bg-tealVitality group-hover:text-white transition-colors duration-300">
-                            <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
-                            </svg>
-                        </div>
-                        <h3 className="text-2xl font-bold text-midnight mb-4">Gestão de Clientes</h3>
-                        <p className="text-gray-500 mb-6 leading-relaxed">
-                            CRM completo para fidelizar tutores. Histórico de Pagamento, preferências e comunicação automatizada via WhatsApp.
-                        </p>
-                        <a href="#" className="text-tealVitality font-bold flex items-center gap-2 group-hover:gap-3 transition-all">
-                            Saiba mais 
-                            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
-                        </a>
-                    </div>
-
-                    {/* Feature Card 2 */}
-                    <div className="group bg-white p-10 rounded-[40px] shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 relative overflow-hidden" data-aos="fade-up" data-aos-delay="200">
-                        <div className="absolute top-0 right-0 w-32 h-32 bg-pawOrange/5 rounded-bl-[100px] -mr-10 -mt-10 transition-transform group-hover:scale-150 duration-500"></div>
-
-                        <div className="w-16 h-16 bg-pawOrange/10 rounded-2xl flex items-center justify-center text-pawOrange mb-8 group-hover:bg-pawOrange group-hover:text-white transition-colors duration-300">
-                            <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
-                            </svg>
-                        </div>
-                        <h3 className="text-2xl font-bold text-midnight mb-4">Prontuário Digital</h3>
-                        <p className="text-gray-500 mb-6 leading-relaxed">
-                            Registro clínico detalhado, histórico de vacinas e atendimentos veterinários e alertas de retorno integrados.
-                        </p>
-                        <a href="#" className="text-pawOrange font-bold flex items-center gap-2 group-hover:gap-3 transition-all">
-                            Saiba mais 
-                            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
-                        </a>
-                    </div>
-                    
-                    {/* Feature Card 3 */}
-                    <div className="group bg-white p-10 rounded-[40px] shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 relative overflow-hidden" data-aos="fade-up" data-aos-delay="400">
-                        <div className="absolute top-0 right-0 w-32 h-32 bg-blue-50 rounded-bl-[100px] -mr-10 -mt-10 transition-transform group-hover:scale-150 duration-500"></div>
-
-                        <div className="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-600 mb-8 group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
-                            <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14.121 15.536c-1.171 1.952-3.07 1.952-4.242 0-1.172-1.953-1.172-5.119 0-7.072 1.171-1.952 3.07-1.952 4.242 0M8 10.5h4m-4 3h4m9-1.5a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                            </svg>
-                        </div>
-                        <h3 className="text-2xl font-bold text-midnight mb-4">Banho & Tosa</h3>
-                        <p className="text-gray-500 mb-6 leading-relaxed">
-                            Organize a agenda do grooming com controle de tempos, taxi-dog e pacotes de serviços.
-                        </p>
-                        <a href="#" className="text-blue-600 font-bold flex items-center gap-2 group-hover:gap-3 transition-all">
-                            Saiba mais 
-                            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    );
+const TONES = {
+  teal: {
+    spot: "rgba(0,178,169,.16)",
+    line: "rgba(0,178,169,.7)",
+    chip: "bg-tealVitality/10 text-tealVitality",
+    hover: "group-hover:bg-tealVitality group-hover:text-white",
+    blob: "bg-tealVitality/10",
+    text: "text-tealVitality",
+  },
+  amber: {
+    spot: "rgba(244,163,64,.18)",
+    line: "rgba(244,163,64,.75)",
+    chip: "bg-pawOrange/10 text-pawOrange",
+    hover: "group-hover:bg-pawOrange group-hover:text-white",
+    blob: "bg-pawOrange/10",
+    text: "text-pawOrange",
+  },
+  blue: {
+    spot: "rgba(59,130,246,.16)",
+    line: "rgba(59,130,246,.7)",
+    chip: "bg-blue-500/10 text-blue-600",
+    hover: "group-hover:bg-blue-600 group-hover:text-white",
+    blob: "bg-blue-500/10",
+    text: "text-blue-600",
+  },
 };
+
+const Icon = ({ d, className }) => (
+  <svg
+    className={className}
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.8"
+    viewBox="0 0 24 24"
+  >
+    <path strokeLinecap="round" strokeLinejoin="round" d={d} />
+  </svg>
+);
+
+const PATHS = {
+  users:
+    "M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z",
+  record:
+    "M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z",
+  grooming:
+    "M14.121 15.536c-1.171 1.952-3.07 1.952-4.242 0-1.172-1.953-1.172-5.119 0-7.072 1.171-1.952 3.07-1.952 4.242 0M8 10.5h4m-4 3h4m9-1.5a9 9 0 11-18 0 9 9 0 0118 0z",
+  box: "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4",
+  cash: "M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z",
+  chat: "M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.86 9.86 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z",
+};
+
+const FEATURES = [
+  {
+    tone: "teal",
+    icon: PATHS.users,
+    title: "Gestão de Clientes",
+    text: "CRM completo para fidelizar tutores. Histórico de pagamentos, preferências e comunicação automatizada via WhatsApp.",
+    span: "lg:col-span-3",
+    tags: ["CRM", "Histórico", "WhatsApp"],
+  },
+  {
+    tone: "amber",
+    icon: PATHS.record,
+    title: "Prontuário Digital",
+    text: "Registro clínico detalhado, histórico de vacinas, atendimentos veterinários e alertas de retorno integrados.",
+    span: "lg:col-span-3",
+    tags: ["Vacinas", "Clínico", "Alertas"],
+  },
+  {
+    tone: "blue",
+    icon: PATHS.grooming,
+    title: "Banho & Tosa",
+    text: "Agenda de grooming com controle de tempos, taxi-dog e pacotes de serviços.",
+    span: "lg:col-span-2",
+    tags: ["Taxi-dog", "Pacotes"],
+  },
+  {
+    tone: "teal",
+    icon: PATHS.cash,
+    title: "Fluxo de Caixa",
+    text: "Entradas, saídas e formas de pagamento registradas automaticamente a cada atendimento.",
+    span: "lg:col-span-2",
+    tags: ["Financeiro"],
+  },
+  {
+    tone: "amber",
+    icon: PATHS.box,
+    title: "Controle de Estoque",
+    text: "Rações, medicamentos e produtos com baixa automática e aviso de reposição.",
+    span: "lg:col-span-2",
+    tags: ["Reposição"],
+  },
+];
+
+const FeatureCard = ({ feature, index }) => {
+  const tone = TONES[feature.tone];
+
+  return (
+    <Reveal
+      delay={index * 90}
+      className={`${feature.span} col-span-1 md:col-span-2`}
+    >
+      <SpotlightCard
+        spot={tone.spot}
+        line={tone.line}
+        className="group flex h-full flex-col overflow-hidden rounded-[32px] border border-midnight/[.06] bg-white p-8 shadow-soft transition-all duration-500 hover:-translate-y-2 hover:shadow-lift lg:p-10"
+      >
+        {/* Mancha decorativa que cresce no hover */}
+        <div
+          className={`pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-bl-[110px] ${tone.blob} transition-transform duration-700 group-hover:scale-[1.7]`}
+        />
+
+        <div
+          className={`mb-7 flex h-14 w-14 items-center justify-center rounded-2xl transition-all duration-500 group-hover:-rotate-6 group-hover:scale-110 ${tone.chip} ${tone.hover}`}
+        >
+          <Icon d={feature.icon} className="h-7 w-7" />
+        </div>
+
+        <h3 className="mb-3 font-display text-2xl font-bold text-midnight">
+          {feature.title}
+        </h3>
+        <p className="mb-6 flex-1 leading-relaxed text-midnight/55">
+          {feature.text}
+        </p>
+
+        <div className="flex flex-wrap gap-2">
+          {feature.tags.map((tag) => (
+            <span
+              key={tag}
+              className="rounded-full bg-midnight/[.045] px-3 py-1 text-xs font-semibold text-midnight/50 transition-colors duration-300 group-hover:bg-midnight/[.08]"
+            >
+              {tag}
+            </span>
+          ))}
+        </div>
+      </SpotlightCard>
+    </Reveal>
+  );
+};
+
+const Features = () => (
+  <section id="features" className="relative overflow-hidden bg-softIvory py-28">
+    <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-midnight/10 to-transparent" />
+    <div className="pointer-events-none absolute left-1/2 top-0 -z-0 h-[420px] w-[820px] -translate-x-1/2 rounded-full bg-tealVitality/[.07] blur-[120px]" />
+
+    <div className="relative mx-auto max-w-7xl px-6">
+      <div className="mx-auto mb-20 max-w-3xl text-center">
+        <Reveal>
+          <SectionLabel tone="amber">Funcionalidades</SectionLabel>
+        </Reveal>
+        <Reveal delay={90}>
+          <h2 className="mb-6 mt-6 font-display text-[clamp(2rem,4.4vw,3.25rem)] font-extrabold leading-[1.08] text-midnight">
+            Tudo que o seu pet shop faz,
+            <br className="hidden sm:block" /> em{" "}
+            <span className="text-gradient">um só lugar</span>
+          </h2>
+        </Reveal>
+        <Reveal delay={180}>
+          <p className="text-lg leading-relaxed text-midnight/55">
+            Ferramentas desenhadas para o fluxo real de clínicas veterinárias e
+            pet shops — não um ERP genérico adaptado às pressas.
+          </p>
+        </Reveal>
+      </div>
+
+      <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-6">
+        {FEATURES.map((feature, i) => (
+          <FeatureCard key={feature.title} feature={feature} index={i} />
+        ))}
+      </div>
+    </div>
+  </section>
+);
 
 export default Features;
