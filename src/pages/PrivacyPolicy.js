@@ -17,7 +17,7 @@ const PrivacyPolicy = () => {
 
     return (
         <div className="font-sans antialiased text-gray-900 bg-white">
-            <Navigation />
+            <Navigation solid />
 
             {/* Header */}
             <div className="bg-midnight pt-36 pb-16">
